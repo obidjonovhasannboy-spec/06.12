@@ -1,0 +1,8 @@
+{
+  "appId": "uz.englishquest.app",
+  "appName": "English Quest",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
